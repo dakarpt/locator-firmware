@@ -52,7 +52,8 @@ fim. Para mapas públicos isso explica-se (não vai credencial nenhuma); para
 Por isso a imagem é **assinada**, e o canal pode ser hostil sem que importe:
 
 1. a chave **privada** nunca está neste repositório, nem em nenhum outro;
-2. a chave **pública** está congelada no `.uf2`, que não se actualiza por WiFi;
+2. a chave **pública** está em dois sítios no aparelho, e um desacordo entre
+   elas **recusa tudo** (ver abaixo);
 3. o aparelho só escreve a partição se a assinatura fechar.
 
 ⭐ É isso que torna o servidor **descartável**: GitHub hoje, outra coisa amanhã.
@@ -75,17 +76,43 @@ descarregar 1,1 MB para falhar no fim — e, pior, faz parecer que há
 verificação. Com `"sig": null` o aparelho **recusa** o update e diz porquê;
 nunca se instala "porque não havia nada a comparar".
 
-⛔ **E a âncora de confiança ainda não está fechada.** A chave pública viaja
-hoje *dentro* da imagem; enquanto for assim, a verificação protege de um
-servidor trocado e de rede hostil, mas não de uma imagem que já tenha sido
-instalada — uma imagem maliciosa traria a sua própria chave. Fechar a cadeia
-exige congelar a pública no `.uf2`, que não se actualiza por WiFi.
+### A âncora: dois sítios, e um desacordo recusa tudo
 
-### ⚠️ A instalação ainda não existe
+A chave pública está em dois lugares no aparelho:
 
-O aparelho descarrega e **prova** a imagem, mas escrevê-la na partição exige um
-modo de arranque: não se reescreve a partição de onde o código está a executar.
-Até lá, instala-se por cabo.
+| | um update reescreve? | a app pode reescrever? |
+|---|---|---|
+| `/ota_pubkey.json`, no sistema de ficheiros | **não** (um update toca na partição) | sim |
+| `ota_key`, dentro da imagem ROMFS | **sim** | — |
+
+A do sistema de ficheiros tem precedência, e **se as duas discordarem o
+aparelho recusa todos os updates** e di-lo no ecrã (`chave discorda`).
+Repoõe-se por cabo.
+
+⭐ Duas cópias que se escolhem em silêncio são dois donos; duas que, ao
+discordarem, param tudo e dizem porquê, são um dono com uma testemunha.
+
+⛔ **O que isto ainda não fecha:** a aplicação tem escrita no sistema de
+ficheiros, logo uma imagem maliciosa **já instalada** pode substituir a âncora
+para o update seguinte. A única cópia que nem a aplicação pode reescrever é
+uma congelada no `.uf2` — e essa exige uma build de firmware e um cabo. O que
+**está** fechado: um servidor trocado ou uma rede hostil não conseguem pôr uma
+primeira imagem no aparelho.
+
+### ✅ A instalação acontece no arranque, e tem volta atrás
+
+Não se reescreve a partição de onde o código está a executar — por isso a
+aplicação descarrega, prova e reinicia, e quem instala é o código de arranque:
+
+1. confere outra vez o `sha256` do ficheiro;
+2. copia a partição actual para uma cópia de reversão — **antes** de escrever;
+3. apaga a partição toda e escreve a imagem nova;
+4. lê de volta e confere o `sha256`;
+5. reinicia.
+
+Se a aplicação nova não chegar viva ao laço principal em três arranques, a
+cópia de reversão volta sozinha. E uma escrita interrompida é detectada no
+arranque seguinte (há uma marca no sistema de ficheiros) e recuperada.
 ## Verificar uma imagem à mão
 
 ```sh
@@ -95,3 +122,10 @@ sha256sum locator-1.0.0.romfs      # tem de dar o sha256 do manifesto
 O mesmo número aparece no aparelho em **Definições › About**, calculado sobre
 os bytes da imagem (cabeçalho + comprimento), não sobre a partição inteira — a
 cauda da partição guarda restos de deploys anteriores e não faz parte da imagem.
+
+## Direitos
+
+© 2026. **Todos os direitos reservados.** As imagens e assinaturas aqui
+publicadas existem para que o aparelho se possa actualizar e para que quem o
+tenha possa verificar o que instala. Não há licença de uso, cópia ou
+redistribuição — o código-fonte é privado.
