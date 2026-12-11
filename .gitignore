@@ -1,0 +1,7 @@
+# As imagens NAO entram no historico do git -- e por isso que os updates vao
+# em GitHub Releases e nao em ficheiros versionados.  Vinte versoes de 1,1 MB
+# seriam 22 MB de historico que nunca encolhe.
+*.romfs
+*.romfs.sig
+*.uf2
+*.img

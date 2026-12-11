@@ -1,0 +1,4 @@
+# O manifest.json e BUSCADO em bruto por um aparelho -- os bytes servidos tem
+# de ser os mesmos em qualquer maquina, independentemente do core.autocrlf de
+# quem commita.  LF, sempre.
+* text=auto eol=lf
