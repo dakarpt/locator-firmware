@@ -1,10 +1,10 @@
 {
-  "versao": "1.2.0",
+  "versao": "1.3.0",
   "data": "2026-12-11",
-  "romfs_bytes": 1129732,
-  "sha256": "fd406dc5433bb6e70fc8e4e3e9d26916318eceb1a01e87ed3ebc31637edaf2ce",
-  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.2.0/locator-1.2.0.romfs",
-  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.2.0/locator-1.2.0.romfs.sig",
+  "romfs_bytes": 1131812,
+  "sha256": "c65f32c1d060dec5a9af7f6eed56725ca0812843dd59eb77b60cb59a6bbccdd3",
+  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.3.0/locator-1.3.0.romfs",
+  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.3.0/locator-1.3.0.romfs.sig",
   "minimo_firmware": "1.29.0",
-  "notas": "OTA completo: instala no arranque, com volta atras."
+  "notas": "Log dos updates em About."
 }
