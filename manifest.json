@@ -1,10 +1,10 @@
 {
-  "versao": "1.4.0",
+  "versao": "1.5.0",
   "data": "2026-12-11",
-  "romfs_bytes": 1141016,
-  "sha256": "6609113bfbbffe06701aa3607674c3299b73418b1f3b996361a720d71f00d260",
-  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.4.0/locator-1.4.0.romfs",
-  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.4.0/locator-1.4.0.romfs.sig",
+  "romfs_bytes": 1142850,
+  "sha256": "d022f119365f19e9e69d693f9eefccc04517e0a80bc3ed12d61e6fafaee92f30",
+  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.0/locator-1.5.0.romfs",
+  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.0/locator-1.5.0.romfs.sig",
   "minimo_firmware": "1.29.0",
-  "notas": "About novo: aviso em cada passo"
+  "notas": "Toque nao pisa o cartao; About legivel"
 }
