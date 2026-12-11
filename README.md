@@ -60,16 +60,32 @@ E o endereço do manifesto é uma definição no aparelho (`conf.json`), não um
 literal — senão mudar de host exigiria um update, que é exactamente o que não se
 consegue fazer quando o host dos updates morreu.
 
-### ⛔ Estado actual: `"sig": null`
+### ✅ Desde a v1.1.0 as imagens vão **assinadas**
 
-A verificação de assinatura **ainda não está escrita** (é a fase 5 do plano), e
-por isso o campo vem `null` — dito, não omitido.
+A chave pública está em [`pubkey.pem`](pubkey.pem). Para verificar à mão:
 
-Enquanto for `null`, a regra do lado do aparelho é: **instala-se se e só se a
-assinatura fechar.** Sem `sig`, o update **recusa-se e diz porquê**; nunca se
-instala "porque não havia nada a comparar". Até lá o manifesto serve para
-**avisar que há versão nova**, e não para instalar nada.
+```sh
+openssl dgst -sha256 -verify pubkey.pem \
+    -signature locator-1.1.0.romfs.sig locator-1.1.0.romfs
+```
 
+⚠️ **O `sig` do manifesto só aparece se a assinatura estiver publicada.** Um
+manifesto que aponta para uma assinatura que não existe manda o aparelho
+descarregar 1,1 MB para falhar no fim — e, pior, faz parecer que há
+verificação. Com `"sig": null` o aparelho **recusa** o update e diz porquê;
+nunca se instala "porque não havia nada a comparar".
+
+⛔ **E a âncora de confiança ainda não está fechada.** A chave pública viaja
+hoje *dentro* da imagem; enquanto for assim, a verificação protege de um
+servidor trocado e de rede hostil, mas não de uma imagem que já tenha sido
+instalada — uma imagem maliciosa traria a sua própria chave. Fechar a cadeia
+exige congelar a pública no `.uf2`, que não se actualiza por WiFi.
+
+### ⚠️ A instalação ainda não existe
+
+O aparelho descarrega e **prova** a imagem, mas escrevê-la na partição exige um
+modo de arranque: não se reescreve a partição de onde o código está a executar.
+Até lá, instala-se por cabo.
 ## Verificar uma imagem à mão
 
 ```sh
