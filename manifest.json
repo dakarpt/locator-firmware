@@ -1,10 +1,10 @@
 {
-  "versao": "1.5.1",
+  "versao": "1.5.2",
   "data": "2026-12-12",
-  "romfs_bytes": 1142970,
-  "sha256": "48a49ae02e6e8bb15bc6bca82b895387ddb31d38a0c848b52264a58b4b07bbbc",
-  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.1/locator-1.5.1.romfs",
-  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.1/locator-1.5.1.romfs.sig",
+  "romfs_bytes": 1145056,
+  "sha256": "467bd240301fbb615aa0896640154d3c38e429c2405e2699602cd47f26900671",
+  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.2/locator-1.5.2.romfs",
+  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.2/locator-1.5.2.romfs.sig",
   "minimo_firmware": "1.29.0",
-  "notas": "O back volta ao submenu das Definicoes"
+  "notas": "Duas opcoes e cancelar a descarga"
 }
