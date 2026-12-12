@@ -1,10 +1,10 @@
 {
-  "versao": "1.5.2",
+  "versao": "1.5.3",
   "data": "2026-12-12",
-  "romfs_bytes": 1145056,
-  "sha256": "467bd240301fbb615aa0896640154d3c38e429c2405e2699602cd47f26900671",
-  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.2/locator-1.5.2.romfs",
-  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.2/locator-1.5.2.romfs.sig",
+  "romfs_bytes": 1145574,
+  "sha256": "1ce1e2d4a5d84c031359c2835891888a1d7d02c005d18a53946978ed8d3596b8",
+  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.3/locator-1.5.3.romfs",
+  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.3/locator-1.5.3.romfs.sig",
   "minimo_firmware": "1.29.0",
-  "notas": "Duas opcoes e cancelar a descarga"
+  "notas": "Canal que nao pega: reescreve-se sozinho"
 }
