@@ -1,10 +1,13 @@
 {
-  "versao": "1.6.3",
+  "versao": "1.6.4",
   "data": "2026-12-13",
-  "romfs_bytes": 1154774,
-  "sha256": "51bbe5db41b694bd15dd4d68f5eef3217b9469fd13b8363c293a7467a488cbb0",
-  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.3/locator-1.6.3.romfs",
-  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.3/locator-1.6.3.romfs.sig",
+  "romfs_bytes": 1155756,
+  "sha256": "ba9cd76382b23199d955e49f490e367fd867de160bbfdf8ba97af3436088d4e9",
+  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.4/locator-1.6.4.romfs",
+  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.4/locator-1.6.4.romfs.sig",
   "minimo_firmware": "1.29.0",
-  "notas": "Caixa avisa, assistente pergunta"
+  "notas": "OTA comprimido: 41% menos",
+  "z_bytes": 679185,
+  "z_sha256": "7a280e39f15e24874b0c0d881d6862596b37ce9f9b8344fab06c7c4d62a94584",
+  "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.4/locator-1.6.4.romfs.z"
 }
