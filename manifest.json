@@ -1,10 +1,10 @@
 {
-  "versao": "1.5.7",
+  "versao": "1.5.8",
   "data": "2026-12-13",
   "romfs_bytes": 1153884,
-  "sha256": "7c09178ee1fc0a348e19f2b15cd78fbd9cd86cb7963b66b7ed9e738ece4fd7ee",
-  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.7/locator-1.5.7.romfs",
-  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.7/locator-1.5.7.romfs.sig",
+  "sha256": "2ca62b0ced1f9dd74fd893c8581b1f9fce78a31601a9dae795ef9fafd8843f36",
+  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.8/locator-1.5.8.romfs",
+  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.8/locator-1.5.8.romfs.sig",
   "minimo_firmware": "1.29.0",
-  "notas": "Hora da mudanca, e caixas que saem"
+  "notas": "Ecra da instalacao mais legivel"
 }
