@@ -1,10 +1,10 @@
 {
-  "versao": "1.5.5",
+  "versao": "1.5.6",
   "data": "2026-12-13",
-  "romfs_bytes": 1149970,
-  "sha256": "d6fb0c1a96db8c9515b6a30a91545098e7c3bec47875bf4a1dee68f5c5d6b505",
-  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.5/locator-1.5.5.romfs",
-  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.5/locator-1.5.5.romfs.sig",
+  "romfs_bytes": 1153018,
+  "sha256": "746c6685346ae793cca1e515977bada9928645fabe3ae52402365dc46df406ef",
+  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.6/locator-1.5.6.romfs",
+  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.6/locator-1.5.6.romfs.sig",
   "minimo_firmware": "1.29.0",
-  "notas": "barra residente, e so descarregar"
+  "notas": "Reposicao da chave confirma-se e repete"
 }
