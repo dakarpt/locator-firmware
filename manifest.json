@@ -1,10 +1,10 @@
 {
-  "versao": "1.6.0",
+  "versao": "1.6.1",
   "data": "2026-12-13",
-  "romfs_bytes": 1154124,
-  "sha256": "cd33c4e25cea8d010013fd899da65c39a76a16f057a9b72913af7e0b76007c94",
-  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.0/locator-1.6.0.romfs",
-  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.0/locator-1.6.0.romfs.sig",
+  "romfs_bytes": 1154284,
+  "sha256": "9d073ddbde284a1adafdbf769ec5ca8de48b24d42636e8462510ddd096924562",
+  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.1/locator-1.6.1.romfs",
+  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.1/locator-1.6.1.romfs.sig",
   "minimo_firmware": "1.29.0",
-  "notas": "Para ensaiar o auto check"
+  "notas": "Relogio posto: auto check vivo"
 }
