@@ -1,13 +1,13 @@
 {
-  "versao": "1.6.4",
+  "versao": "1.6.5",
   "data": "2026-12-13",
-  "romfs_bytes": 1155756,
-  "sha256": "ba9cd76382b23199d955e49f490e367fd867de160bbfdf8ba97af3436088d4e9",
-  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.4/locator-1.6.4.romfs",
-  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.4/locator-1.6.4.romfs.sig",
+  "romfs_bytes": 1155900,
+  "sha256": "566f05f7d62c105f98cdde5f077cb078adae85ee0f6f890b8b155d7bdea3f20d",
+  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.5/locator-1.6.5.romfs",
+  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.5/locator-1.6.5.romfs.sig",
   "minimo_firmware": "1.29.0",
-  "notas": "OTA comprimido: 41% menos",
-  "z_bytes": 679185,
-  "z_sha256": "7a280e39f15e24874b0c0d881d6862596b37ce9f9b8344fab06c7c4d62a94584",
-  "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.4/locator-1.6.4.romfs.z"
+  "notas": "Aviso da bateria fica fresco",
+  "z_bytes": 679274,
+  "z_sha256": "e65ca221bd7c5c607158696a672859eaf650212fc1b5cc88a763c1b23de170d1",
+  "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.5/locator-1.6.5.romfs.z"
 }
