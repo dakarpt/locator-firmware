@@ -1,13 +1,13 @@
 {
-  "versao": "1.6.6",
+  "versao": "1.6.7",
   "data": "2026-12-14",
-  "romfs_bytes": 1156044,
-  "sha256": "6dccea73c8871601c69852832365e2abd19a137fc4aa3aeeec868fce8ba91942",
-  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.6/locator-1.6.6.romfs",
-  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.6/locator-1.6.6.romfs.sig",
+  "romfs_bytes": 1156378,
+  "sha256": "3df2ba232ca2823c96113fad0c73d19edbdd11b47d2ff00b4d01709b58ac1e78",
+  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.7/locator-1.6.7.romfs",
+  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.7/locator-1.6.7.romfs.sig",
   "minimo_firmware": "1.29.0",
-  "notas": "Cor da pilha segue o level()",
-  "z_bytes": 679368,
-  "z_sha256": "5c7e155653379d8456af207461f5554e523afd1b290f08ad8cd8a86bad473013",
-  "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.6/locator-1.6.6.romfs.z"
+  "notas": "falhas com nome, vigia ignora sondas",
+  "z_bytes": 679559,
+  "z_sha256": "52683867de9ef9fdd25039edb36c8711cbc533774de22804248c6c556aedd1c5",
+  "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.7/locator-1.6.7.romfs.z"
 }
