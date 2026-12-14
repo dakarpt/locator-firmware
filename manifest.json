@@ -1,13 +1,10 @@
 {
-  "versao": "1.6.7",
+  "versao": "1.6.8",
   "data": "2026-12-14",
-  "romfs_bytes": 1156378,
-  "sha256": "3df2ba232ca2823c96113fad0c73d19edbdd11b47d2ff00b4d01709b58ac1e78",
-  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.7/locator-1.6.7.romfs",
-  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.7/locator-1.6.7.romfs.sig",
+  "romfs_bytes": 1156540,
+  "sha256": "9804fb7d0b583c0c28e8d0a686e6921c0abbe344a49240a3e69e2ce9e28d65f5",
+  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.8/locator-1.6.8.romfs",
+  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.8/locator-1.6.8.romfs.sig",
   "minimo_firmware": "1.29.0",
-  "notas": "falhas com nome, vigia ignora sondas",
-  "z_bytes": 679559,
-  "z_sha256": "52683867de9ef9fdd25039edb36c8711cbc533774de22804248c6c556aedd1c5",
-  "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.7/locator-1.6.7.romfs.z"
+  "notas": "sig cobre a imagem; esta sem comprimir"
 }
