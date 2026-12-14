@@ -1,13 +1,13 @@
 {
-  "versao": "1.6.5",
-  "data": "2026-12-13",
-  "romfs_bytes": 1155900,
-  "sha256": "566f05f7d62c105f98cdde5f077cb078adae85ee0f6f890b8b155d7bdea3f20d",
-  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.5/locator-1.6.5.romfs",
-  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.5/locator-1.6.5.romfs.sig",
+  "versao": "1.6.6",
+  "data": "2026-12-14",
+  "romfs_bytes": 1156044,
+  "sha256": "6dccea73c8871601c69852832365e2abd19a137fc4aa3aeeec868fce8ba91942",
+  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.6/locator-1.6.6.romfs",
+  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.6/locator-1.6.6.romfs.sig",
   "minimo_firmware": "1.29.0",
-  "notas": "Aviso da bateria fica fresco",
-  "z_bytes": 679274,
-  "z_sha256": "e65ca221bd7c5c607158696a672859eaf650212fc1b5cc88a763c1b23de170d1",
-  "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.5/locator-1.6.5.romfs.z"
+  "notas": "Cor da pilha segue o level()",
+  "z_bytes": 679368,
+  "z_sha256": "5c7e155653379d8456af207461f5554e523afd1b290f08ad8cd8a86bad473013",
+  "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.6/locator-1.6.6.romfs.z"
 }
