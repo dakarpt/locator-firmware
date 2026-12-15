@@ -1,13 +1,13 @@
 {
-  "versao": "1.6.10",
+  "versao": "1.6.11",
   "data": "2026-12-15",
-  "romfs_bytes": 1156604,
-  "sha256": "51c82bbdef02264949dbedd17fca6676db4047a216f2bcbb4fac0671adb72941",
-  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.10/locator-1.6.10.romfs",
-  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.10/locator-1.6.10.romfs.sig",
+  "romfs_bytes": 1157340,
+  "sha256": "a36abc7185915107e80b0692e94674d8e824ce09fd17ef1062c4f4d3a57411e3",
+  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.11/locator-1.6.11.romfs",
+  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.11/locator-1.6.11.romfs.sig",
   "minimo_firmware": "1.29.0",
-  "notas": "Relogios iguais: SPI0 fica quieto",
-  "z_bytes": 679708,
-  "z_sha256": "641a177edc0b259dfadbac3ebd48e53200ece751917b72cf6d44d47fbc464153",
-  "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.10/locator-1.6.10.romfs.z"
+  "notas": "O painel repoe o relogio, nao o cartao",
+  "z_bytes": 680119,
+  "z_sha256": "d3532f95a72070cc75223037a19390fdcf94ce9b0eeedd9547660d3e3e370bff",
+  "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.11/locator-1.6.11.romfs.z"
 }
