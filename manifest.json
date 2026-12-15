@@ -1,13 +1,13 @@
 {
-  "versao": "1.6.9",
-  "data": "2026-12-14",
-  "romfs_bytes": 1156540,
-  "sha256": "d85ca047a64e3447bd7c6dde0422abe9a8acfb6e56b6229bd75b072b247d4d6a",
-  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.9/locator-1.6.9.romfs",
-  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.9/locator-1.6.9.romfs.sig",
+  "versao": "1.6.10",
+  "data": "2026-12-15",
+  "romfs_bytes": 1156604,
+  "sha256": "51c82bbdef02264949dbedd17fca6676db4047a216f2bcbb4fac0671adb72941",
+  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.10/locator-1.6.10.romfs",
+  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.10/locator-1.6.10.romfs.sig",
   "minimo_firmware": "1.29.0",
-  "notas": "volta a comprimir: ensaio do .z",
-  "z_bytes": 679673,
-  "z_sha256": "b0affe73efeaac1bb6c668ca9472c60fc210e6529763fdef0271a7dd34a3b52c",
-  "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.9/locator-1.6.9.romfs.z"
+  "notas": "Relogios iguais: SPI0 fica quieto",
+  "z_bytes": 679708,
+  "z_sha256": "641a177edc0b259dfadbac3ebd48e53200ece751917b72cf6d44d47fbc464153",
+  "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.10/locator-1.6.10.romfs.z"
 }
