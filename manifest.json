@@ -1,13 +1,20 @@
 {
-  "versao": "1.6.12",
+  "versao": "1.6.13",
   "data": "2026-12-16",
-  "romfs_bytes": 1163682,
-  "sha256": "e96745ed89d9079075397492cba6ef5982f09c4c6982f839d0cbcd2573bf4f6f",
-  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.12/locator-1.6.12.romfs",
-  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.12/locator-1.6.12.romfs.sig",
+  "romfs_bytes": 1168298,
+  "sha256": "7892c36d702bd373497c1f44b792aed2689b2a71a9a748e34c82fc0812d5e494",
+  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.13/locator-1.6.13.romfs",
+  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.13/locator-1.6.13.romfs.sig",
   "minimo_firmware": "1.29.0",
-  "notas": "Retenta sozinho; changelog e versoes",
-  "z_bytes": 683622,
-  "z_sha256": "b22f9f6b70fe0d98cc25a87ac9f3552ca71df4722bae172adce511c273791937",
-  "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.12/locator-1.6.12.romfs.z"
+  "notas": "Changelog local e cache no cartao",
+  "mudancas": [
+    "Changelog e Install version abrem mesmo",
+    "Changelog local: nao precisa de WiFi",
+    "5 versoes guardadas no cartao",
+    "Repor sem rede, com sha e assinatura",
+    "A caixa do arranque diz o que mudou"
+  ],
+  "z_bytes": 686470,
+  "z_sha256": "252639aab72f82db25edea4fe997147bafe4fa4cd4d52530fabcc8d71360c292",
+  "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.13/locator-1.6.13.romfs.z"
 }
