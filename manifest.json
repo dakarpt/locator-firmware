@@ -1,20 +1,19 @@
 {
-  "versao": "1.6.13",
+  "versao": "1.6.14",
   "data": "2026-12-16",
-  "romfs_bytes": 1168298,
-  "sha256": "7892c36d702bd373497c1f44b792aed2689b2a71a9a748e34c82fc0812d5e494",
-  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.13/locator-1.6.13.romfs",
-  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.13/locator-1.6.13.romfs.sig",
+  "romfs_bytes": 1168992,
+  "sha256": "4524ba27a5732e2ee48a0ca4ebd8771be1f883ec9ebb7ef2274a0037e69c4b0b",
+  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.14/locator-1.6.14.romfs",
+  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.14/locator-1.6.14.romfs.sig",
   "minimo_firmware": "1.29.0",
-  "notas": "Changelog local e cache no cartao",
+  "notas": "A procura para com o RST e nao prende",
   "mudancas": [
-    "Changelog e Install version abrem mesmo",
-    "Changelog local: nao precisa de WiFi",
-    "5 versoes guardadas no cartao",
-    "Repor sem rede, com sha e assinatura",
-    "A caixa do arranque diz o que mudou"
+    "A procura ja nao prende o ecra 108 s",
+    "RST para a procura a meio",
+    "O aviso anda enquanto espera",
+    "Prazo de 40 s para a procura toda"
   ],
-  "z_bytes": 686470,
-  "z_sha256": "252639aab72f82db25edea4fe997147bafe4fa4cd4d52530fabcc8d71360c292",
-  "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.13/locator-1.6.13.romfs.z"
+  "z_bytes": 686851,
+  "z_sha256": "75adbc8ab3ca8d5a5f0e4117199ebf4b11c87c1c00bc5da8f55fd9e219831433",
+  "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.14/locator-1.6.14.romfs.z"
 }
