@@ -1,18 +1,19 @@
 {
-  "versao": "1.6.15",
+  "versao": "1.6.16",
   "data": "2026-12-16",
   "romfs_bytes": 1169208,
-  "sha256": "ef55e3a7a225a638ae7e3eb82241f25926014b79bad8f614bb84e84040e2965b",
-  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.15/locator-1.6.15.romfs",
-  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.15/locator-1.6.15.romfs.sig",
+  "sha256": "647f06f17b0a6a73b79cfd056f104500b217b1d7d8f7f90f49b59533747f6167",
+  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.16/locator-1.6.16.romfs",
+  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.16/locator-1.6.16.romfs.sig",
   "minimo_firmware": "1.29.0",
-  "notas": "O changelog chega com a descarga",
+  "notas": "Ensaio do changelog e da cache",
   "mudancas": [
-    "Changelog local: vem com a descarga",
-    "Baixar hoje, instalar sem rede amanha",
-    "A cache do cartao diz porque falhou"
+    "Versao de ensaio: so muda o numero",
+    "Prova o changelog local",
+    "Prova a cache no cartao",
+    "Prova a caixa do arranque"
   ],
-  "z_bytes": 686981,
-  "z_sha256": "9f1832156868554abbe86d58824eb15c8fd6c5d3a6b08b1a167a731835cb3b25",
-  "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.15/locator-1.6.15.romfs.z"
+  "z_bytes": 686979,
+  "z_sha256": "ed1a671b3c51e4c7f519f0fbf0c6bd6bf5e37bb14f202545b495c7a0f80179cc",
+  "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.16/locator-1.6.16.romfs.z"
 }
