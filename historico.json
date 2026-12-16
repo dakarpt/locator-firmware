@@ -1,0 +1,395 @@
+{
+  "versoes": [
+    {
+      "versao": "1.6.12",
+      "data": "2026-12-16",
+      "romfs_bytes": 1163682,
+      "sha256": "e96745ed89d9079075397492cba6ef5982f09c4c6982f839d0cbcd2573bf4f6f",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.12/locator-1.6.12.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.12/locator-1.6.12.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "Retenta sozinho; changelog e versoes",
+      "z_bytes": 683622,
+      "z_sha256": "b22f9f6b70fe0d98cc25a87ac9f3552ca71df4722bae172adce511c273791937",
+      "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.12/locator-1.6.12.romfs.z",
+      "mudancas": [
+        "WiFi e download retentam sozinhos",
+        "Changelog em About, por versao",
+        "Instalar uma versao a escolha",
+        "Chao na 1.6.8 (instalador partido)"
+      ]
+    },
+    {
+      "versao": "1.6.11",
+      "data": "2026-12-15",
+      "romfs_bytes": 1157340,
+      "sha256": "a36abc7185915107e80b0692e94674d8e824ce09fd17ef1062c4f4d3a57411e3",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.11/locator-1.6.11.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.11/locator-1.6.11.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "O painel repoe o relogio, nao o cartao",
+      "z_bytes": 680119,
+      "z_sha256": "d3532f95a72070cc75223037a19390fdcf94ce9b0eeedd9547660d3e3e370bff",
+      "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.11/locator-1.6.11.romfs.z",
+      "mudancas": [
+        "O painel repoe o relogio, nao o cartao"
+      ]
+    },
+    {
+      "versao": "1.6.10",
+      "data": "2026-12-15",
+      "romfs_bytes": 1156604,
+      "sha256": "51c82bbdef02264949dbedd17fca6676db4047a216f2bcbb4fac0671adb72941",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.10/locator-1.6.10.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.10/locator-1.6.10.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "Relogios iguais: SPI0 fica quieto",
+      "z_bytes": 679708,
+      "z_sha256": "641a177edc0b259dfadbac3ebd48e53200ece751917b72cf6d44d47fbc464153",
+      "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.10/locator-1.6.10.romfs.z",
+      "mudancas": [
+        "Relogios iguais: SPI0 fica quieto"
+      ]
+    },
+    {
+      "versao": "1.6.9",
+      "data": "2026-12-14",
+      "romfs_bytes": 1156540,
+      "sha256": "d85ca047a64e3447bd7c6dde0422abe9a8acfb6e56b6229bd75b072b247d4d6a",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.9/locator-1.6.9.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.9/locator-1.6.9.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "volta a comprimir: ensaio do .z",
+      "z_bytes": 679673,
+      "z_sha256": "b0affe73efeaac1bb6c668ca9472c60fc210e6529763fdef0271a7dd34a3b52c",
+      "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.9/locator-1.6.9.romfs.z",
+      "mudancas": [
+        "volta a comprimir: ensaio do .z"
+      ]
+    },
+    {
+      "versao": "1.6.8",
+      "data": "2026-12-14",
+      "romfs_bytes": 1156540,
+      "sha256": "9804fb7d0b583c0c28e8d0a686e6921c0abbe344a49240a3e69e2ce9e28d65f5",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.8/locator-1.6.8.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.8/locator-1.6.8.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "sig cobre a imagem; esta sem comprimir",
+      "mudancas": [
+        "sig cobre a imagem; esta sem comprimir"
+      ]
+    },
+    {
+      "versao": "1.6.7",
+      "data": "2026-12-14",
+      "romfs_bytes": 1156378,
+      "sha256": "3df2ba232ca2823c96113fad0c73d19edbdd11b47d2ff00b4d01709b58ac1e78",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.7/locator-1.6.7.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.7/locator-1.6.7.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "falhas com nome, vigia ignora sondas",
+      "z_bytes": 679559,
+      "z_sha256": "52683867de9ef9fdd25039edb36c8711cbc533774de22804248c6c556aedd1c5",
+      "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.7/locator-1.6.7.romfs.z",
+      "mudancas": [
+        "falhas com nome, vigia ignora sondas"
+      ]
+    },
+    {
+      "versao": "1.6.6",
+      "data": "2026-12-14",
+      "romfs_bytes": 1156044,
+      "sha256": "6dccea73c8871601c69852832365e2abd19a137fc4aa3aeeec868fce8ba91942",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.6/locator-1.6.6.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.6/locator-1.6.6.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "Cor da pilha segue o level()",
+      "z_bytes": 679368,
+      "z_sha256": "5c7e155653379d8456af207461f5554e523afd1b290f08ad8cd8a86bad473013",
+      "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.6/locator-1.6.6.romfs.z",
+      "mudancas": [
+        "Cor da pilha segue o level()"
+      ]
+    },
+    {
+      "versao": "1.6.5",
+      "data": "2026-12-13",
+      "romfs_bytes": 1155900,
+      "sha256": "566f05f7d62c105f98cdde5f077cb078adae85ee0f6f890b8b155d7bdea3f20d",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.5/locator-1.6.5.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.5/locator-1.6.5.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "Aviso da bateria fica fresco",
+      "z_bytes": 679274,
+      "z_sha256": "e65ca221bd7c5c607158696a672859eaf650212fc1b5cc88a763c1b23de170d1",
+      "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.5/locator-1.6.5.romfs.z",
+      "mudancas": [
+        "Aviso da bateria fica fresco"
+      ]
+    },
+    {
+      "versao": "1.6.4",
+      "data": "2026-12-13",
+      "romfs_bytes": 1155756,
+      "sha256": "ba9cd76382b23199d955e49f490e367fd867de160bbfdf8ba97af3436088d4e9",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.4/locator-1.6.4.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.4/locator-1.6.4.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "OTA comprimido: 41% menos",
+      "z_bytes": 679185,
+      "z_sha256": "7a280e39f15e24874b0c0d881d6862596b37ce9f9b8344fab06c7c4d62a94584",
+      "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.4/locator-1.6.4.romfs.z",
+      "mudancas": [
+        "OTA comprimido: 41% menos"
+      ]
+    },
+    {
+      "versao": "1.6.3",
+      "data": "2026-12-13",
+      "romfs_bytes": 1154774,
+      "sha256": "51bbe5db41b694bd15dd4d68f5eef3217b9469fd13b8363c293a7467a488cbb0",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.3/locator-1.6.3.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.3/locator-1.6.3.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "Caixa avisa, assistente pergunta",
+      "mudancas": [
+        "Caixa avisa, assistente pergunta"
+      ]
+    },
+    {
+      "versao": "1.6.2",
+      "data": "2026-12-13",
+      "romfs_bytes": 1154284,
+      "sha256": "e16746f5f5a7bd693d2b1fe6b814011c1d1f4b86843c7f131db31b25992bd6e7",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.2/locator-1.6.2.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.2/locator-1.6.2.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "Para ensaiar o auto check",
+      "mudancas": [
+        "Para ensaiar o auto check"
+      ]
+    },
+    {
+      "versao": "1.6.1",
+      "data": "2026-12-13",
+      "romfs_bytes": 1154284,
+      "sha256": "9d073ddbde284a1adafdbf769ec5ca8de48b24d42636e8462510ddd096924562",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.1/locator-1.6.1.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.1/locator-1.6.1.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "Relogio posto: auto check vivo",
+      "mudancas": [
+        "Relogio posto: auto check vivo"
+      ]
+    },
+    {
+      "versao": "1.6.0",
+      "data": "2026-12-13",
+      "romfs_bytes": 1154124,
+      "sha256": "cd33c4e25cea8d010013fd899da65c39a76a16f057a9b72913af7e0b76007c94",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.0/locator-1.6.0.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.0/locator-1.6.0.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "Para ensaiar o auto check",
+      "mudancas": [
+        "Para ensaiar o auto check"
+      ]
+    },
+    {
+      "versao": "1.5.9",
+      "data": "2026-12-13",
+      "romfs_bytes": 1154124,
+      "sha256": "6729b450bea4adecd65be7e98802ee98fef810ef2e834257541b58233a232d11",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.9/locator-1.5.9.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.9/locator-1.5.9.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "Quadro final diz A REINICIAR",
+      "mudancas": [
+        "Quadro final diz A REINICIAR"
+      ]
+    },
+    {
+      "versao": "1.5.8",
+      "data": "2026-12-13",
+      "romfs_bytes": 1153884,
+      "sha256": "2ca62b0ced1f9dd74fd893c8581b1f9fce78a31601a9dae795ef9fafd8843f36",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.8/locator-1.5.8.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.8/locator-1.5.8.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "Ecra da instalacao mais legivel",
+      "mudancas": [
+        "Ecra da instalacao mais legivel"
+      ]
+    },
+    {
+      "versao": "1.5.7",
+      "data": "2026-12-13",
+      "romfs_bytes": 1153884,
+      "sha256": "7c09178ee1fc0a348e19f2b15cd78fbd9cd86cb7963b66b7ed9e738ece4fd7ee",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.7/locator-1.5.7.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.7/locator-1.5.7.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "Hora da mudanca, e caixas que saem",
+      "mudancas": [
+        "Hora da mudanca, e caixas que saem"
+      ]
+    },
+    {
+      "versao": "1.5.6",
+      "data": "2026-12-13",
+      "romfs_bytes": 1153018,
+      "sha256": "746c6685346ae793cca1e515977bada9928645fabe3ae52402365dc46df406ef",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.6/locator-1.5.6.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.6/locator-1.5.6.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "Reposicao da chave confirma-se e repete",
+      "mudancas": [
+        "Reposicao da chave confirma-se e repete"
+      ]
+    },
+    {
+      "versao": "1.5.5",
+      "data": "2026-12-13",
+      "romfs_bytes": 1149970,
+      "sha256": "d6fb0c1a96db8c9515b6a30a91545098e7c3bec47875bf4a1dee68f5c5d6b505",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.5/locator-1.5.5.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.5/locator-1.5.5.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "barra residente, e so descarregar",
+      "mudancas": [
+        "barra residente, e so descarregar"
+      ]
+    },
+    {
+      "versao": "1.5.4",
+      "data": "2026-12-13",
+      "romfs_bytes": 1148030,
+      "sha256": "2c1ef59c7a758d92ead4c6d5f87718217a4b71f86bf3e9085ea2297f51e0a9ce",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.4/locator-1.5.4.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.4/locator-1.5.4.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "assistente, e o instalador diz o passo",
+      "mudancas": [
+        "assistente, e o instalador diz o passo"
+      ]
+    },
+    {
+      "versao": "1.5.3",
+      "data": "2026-12-12",
+      "romfs_bytes": 1145574,
+      "sha256": "1ce1e2d4a5d84c031359c2835891888a1d7d02c005d18a53946978ed8d3596b8",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.3/locator-1.5.3.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.3/locator-1.5.3.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "Canal que nao pega: reescreve-se sozinho",
+      "mudancas": [
+        "Canal que nao pega: reescreve-se sozinho"
+      ]
+    },
+    {
+      "versao": "1.5.2",
+      "data": "2026-12-12",
+      "romfs_bytes": 1145056,
+      "sha256": "467bd240301fbb615aa0896640154d3c38e429c2405e2699602cd47f26900671",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.2/locator-1.5.2.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.2/locator-1.5.2.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "Duas opcoes e cancelar a descarga",
+      "mudancas": [
+        "Duas opcoes e cancelar a descarga"
+      ]
+    },
+    {
+      "versao": "1.5.1",
+      "data": "2026-12-12",
+      "romfs_bytes": 1142970,
+      "sha256": "48a49ae02e6e8bb15bc6bca82b895387ddb31d38a0c848b52264a58b4b07bbbc",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.1/locator-1.5.1.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.1/locator-1.5.1.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "O back volta ao submenu das Definicoes",
+      "mudancas": [
+        "O back volta ao submenu das Definicoes"
+      ]
+    },
+    {
+      "versao": "1.5.0",
+      "data": "2026-12-11",
+      "romfs_bytes": 1142850,
+      "sha256": "d022f119365f19e9e69d693f9eefccc04517e0a80bc3ed12d61e6fafaee92f30",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.0/locator-1.5.0.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.5.0/locator-1.5.0.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "Toque nao pisa o cartao; About legivel",
+      "mudancas": [
+        "Toque nao pisa o cartao; About legivel"
+      ]
+    },
+    {
+      "versao": "1.4.0",
+      "data": "2026-12-11",
+      "romfs_bytes": 1141016,
+      "sha256": "6609113bfbbffe06701aa3607674c3299b73418b1f3b996361a720d71f00d260",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.4.0/locator-1.4.0.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.4.0/locator-1.4.0.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "About novo: aviso em cada passo",
+      "mudancas": [
+        "About novo: aviso em cada passo"
+      ]
+    },
+    {
+      "versao": "1.3.0",
+      "data": "2026-12-11",
+      "romfs_bytes": 1131812,
+      "sha256": "c65f32c1d060dec5a9af7f6eed56725ca0812843dd59eb77b60cb59a6bbccdd3",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.3.0/locator-1.3.0.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.3.0/locator-1.3.0.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "Log dos updates em About.",
+      "mudancas": [
+        "Log dos updates em About."
+      ]
+    },
+    {
+      "versao": "1.2.0",
+      "data": "2026-12-11",
+      "romfs_bytes": 1129732,
+      "sha256": "fd406dc5433bb6e70fc8e4e3e9d26916318eceb1a01e87ed3ebc31637edaf2ce",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.2.0/locator-1.2.0.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.2.0/locator-1.2.0.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "OTA completo: instala no arranque, com volta atras.",
+      "mudancas": [
+        "OTA completo: instala no arranque, com volta atras."
+      ]
+    },
+    {
+      "versao": "1.1.0",
+      "data": "2026-12-11",
+      "romfs_bytes": 1121928,
+      "sha256": "b0df2d9800890cac45c1b602516d04fbd65afde34f8bdd73f8cc9efe4d6466de",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.1.0/locator-1.1.0.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.1.0/locator-1.1.0.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "Updates por WiFi: ver e baixar.",
+      "mudancas": [
+        "Updates por WiFi: ver e baixar."
+      ]
+    },
+    {
+      "versao": "1.0.0",
+      "data": "2026-12-11",
+      "romfs_bytes": 1113482,
+      "sha256": "420f37fd1fb445d51ed0aa0481013e0c0db7d3dbf1363d21831ed86e7e343c58",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.0.0/locator-1.0.0.romfs",
+      "sig": null,
+      "minimo_firmware": "1.29.0",
+      "notas": "Primeira versao publicada.",
+      "mudancas": [
+        "Primeira versao publicada."
+      ]
+    }
+  ]
+}
