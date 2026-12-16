@@ -1,6 +1,24 @@
 {
   "versoes": [
     {
+      "versao": "1.6.15",
+      "data": "2026-12-16",
+      "romfs_bytes": 1169208,
+      "sha256": "ef55e3a7a225a638ae7e3eb82241f25926014b79bad8f614bb84e84040e2965b",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.15/locator-1.6.15.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.15/locator-1.6.15.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "O changelog chega com a descarga",
+      "mudancas": [
+        "Changelog local: vem com a descarga",
+        "Baixar hoje, instalar sem rede amanha",
+        "A cache do cartao diz porque falhou"
+      ],
+      "z_bytes": 686981,
+      "z_sha256": "9f1832156868554abbe86d58824eb15c8fd6c5d3a6b08b1a167a731835cb3b25",
+      "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.15/locator-1.6.15.romfs.z"
+    },
+    {
       "versao": "1.6.14",
       "data": "2026-12-16",
       "romfs_bytes": 1168992,
@@ -415,19 +433,6 @@
       "notas": "Updates por WiFi: ver e baixar.",
       "mudancas": [
         "Updates por WiFi: ver e baixar."
-      ]
-    },
-    {
-      "versao": "1.0.0",
-      "data": "2026-12-11",
-      "romfs_bytes": 1113482,
-      "sha256": "420f37fd1fb445d51ed0aa0481013e0c0db7d3dbf1363d21831ed86e7e343c58",
-      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.0.0/locator-1.0.0.romfs",
-      "sig": null,
-      "minimo_firmware": "1.29.0",
-      "notas": "Primeira versao publicada.",
-      "mudancas": [
-        "Primeira versao publicada."
       ]
     }
   ]

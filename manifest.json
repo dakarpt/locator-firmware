@@ -1,19 +1,18 @@
 {
-  "versao": "1.6.14",
+  "versao": "1.6.15",
   "data": "2026-12-16",
-  "romfs_bytes": 1168992,
-  "sha256": "4524ba27a5732e2ee48a0ca4ebd8771be1f883ec9ebb7ef2274a0037e69c4b0b",
-  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.14/locator-1.6.14.romfs",
-  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.14/locator-1.6.14.romfs.sig",
+  "romfs_bytes": 1169208,
+  "sha256": "ef55e3a7a225a638ae7e3eb82241f25926014b79bad8f614bb84e84040e2965b",
+  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.15/locator-1.6.15.romfs",
+  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.15/locator-1.6.15.romfs.sig",
   "minimo_firmware": "1.29.0",
-  "notas": "A procura para com o RST e nao prende",
+  "notas": "O changelog chega com a descarga",
   "mudancas": [
-    "A procura ja nao prende o ecra 108 s",
-    "RST para a procura a meio",
-    "O aviso anda enquanto espera",
-    "Prazo de 40 s para a procura toda"
+    "Changelog local: vem com a descarga",
+    "Baixar hoje, instalar sem rede amanha",
+    "A cache do cartao diz porque falhou"
   ],
-  "z_bytes": 686851,
-  "z_sha256": "75adbc8ab3ca8d5a5f0e4117199ebf4b11c87c1c00bc5da8f55fd9e219831433",
-  "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.14/locator-1.6.14.romfs.z"
+  "z_bytes": 686981,
+  "z_sha256": "9f1832156868554abbe86d58824eb15c8fd6c5d3a6b08b1a167a731835cb3b25",
+  "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.15/locator-1.6.15.romfs.z"
 }
