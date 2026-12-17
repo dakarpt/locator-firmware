@@ -1,6 +1,25 @@
 {
   "versoes": [
     {
+      "versao": "1.6.18",
+      "data": "2026-12-17",
+      "romfs_bytes": 1169866,
+      "sha256": "3d46b241f6416fdb73549ee7bf7fa8993a772960dbab97ecc7040fadb1cd38ce",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.18/locator-1.6.18.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.18/locator-1.6.18.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "Do cartao sem rede, e cursor rapido",
+      "mudancas": [
+        "Versao no cartao nao acende o WiFi",
+        "Instala do sd, com sha e assinatura",
+        "Cursor do Install version 3x mais rapido",
+        "Se o cartao falhar, ainda ha a rede"
+      ],
+      "z_bytes": 687362,
+      "z_sha256": "3435275db2d9fddbcd53b9f9b38beeff1599479ded7276ab59d266a669832a50",
+      "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.18/locator-1.6.18.romfs.z"
+    },
+    {
       "versao": "1.6.17",
       "data": "2026-12-17",
       "romfs_bytes": 1169208,
@@ -432,19 +451,6 @@
       "notas": "About novo: aviso em cada passo",
       "mudancas": [
         "About novo: aviso em cada passo"
-      ]
-    },
-    {
-      "versao": "1.3.0",
-      "data": "2026-12-11",
-      "romfs_bytes": 1131812,
-      "sha256": "c65f32c1d060dec5a9af7f6eed56725ca0812843dd59eb77b60cb59a6bbccdd3",
-      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.3.0/locator-1.3.0.romfs",
-      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.3.0/locator-1.3.0.romfs.sig",
-      "minimo_firmware": "1.29.0",
-      "notas": "Log dos updates em About.",
-      "mudancas": [
-        "Log dos updates em About."
       ]
     }
   ]
