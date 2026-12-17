@@ -1,6 +1,25 @@
 {
   "versoes": [
     {
+      "versao": "1.6.19",
+      "data": "2026-12-17",
+      "romfs_bytes": 1170006,
+      "sha256": "883e2100abf8deb36566466dbc6594c971f5000262e8ec1e04df97e05f85c53e",
+      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.19/locator-1.6.19.romfs",
+      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.19/locator-1.6.19.romfs.sig",
+      "minimo_firmware": "1.29.0",
+      "notas": "Repor do cartao funciona mesmo",
+      "mudancas": [
+        "Do cartao: conferia o .z contra a imagem",
+        "100% das reposicoes falhavam",
+        "Agora instala mesmo sem rede",
+        "E diz porque, se o cartao falhar"
+      ],
+      "z_bytes": 687457,
+      "z_sha256": "dbbf0f2cd4058c9d85446095544acc5eba8f07e21e3de3d16dd96eb6ef844c46",
+      "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.19/locator-1.6.19.romfs.z"
+    },
+    {
       "versao": "1.6.18",
       "data": "2026-12-17",
       "romfs_bytes": 1169866,
@@ -438,19 +457,6 @@
       "notas": "Toque nao pisa o cartao; About legivel",
       "mudancas": [
         "Toque nao pisa o cartao; About legivel"
-      ]
-    },
-    {
-      "versao": "1.4.0",
-      "data": "2026-12-11",
-      "romfs_bytes": 1141016,
-      "sha256": "6609113bfbbffe06701aa3607674c3299b73418b1f3b996361a720d71f00d260",
-      "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.4.0/locator-1.4.0.romfs",
-      "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.4.0/locator-1.4.0.romfs.sig",
-      "minimo_firmware": "1.29.0",
-      "notas": "About novo: aviso em cada passo",
-      "mudancas": [
-        "About novo: aviso em cada passo"
       ]
     }
   ]
