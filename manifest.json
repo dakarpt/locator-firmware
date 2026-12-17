@@ -1,19 +1,19 @@
 {
-  "versao": "1.6.16",
-  "data": "2026-12-16",
+  "versao": "1.6.17",
+  "data": "2026-12-17",
   "romfs_bytes": 1169208,
-  "sha256": "647f06f17b0a6a73b79cfd056f104500b217b1d7d8f7f90f49b59533747f6167",
-  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.16/locator-1.6.16.romfs",
-  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.16/locator-1.6.16.romfs.sig",
+  "sha256": "261175814d88a74a1f43218a4308160f5a3e6cf08a064d6971259ec26409cf95",
+  "url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.17/locator-1.6.17.romfs",
+  "sig": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.17/locator-1.6.17.romfs.sig",
   "minimo_firmware": "1.29.0",
-  "notas": "Ensaio do changelog e da cache",
+  "notas": "Duas em cache: da para regredir",
   "mudancas": [
-    "Versao de ensaio: so muda o numero",
-    "Prova o changelog local",
-    "Prova a cache no cartao",
-    "Prova a caixa do arranque"
+    "Segunda versao de ensaio",
+    "Agora ha duas no cartao",
+    "Da para voltar a 1.6.16 sem rede",
+    "Prova o sha e a assinatura do sd"
   ],
   "z_bytes": 686979,
-  "z_sha256": "ed1a671b3c51e4c7f519f0fbf0c6bd6bf5e37bb14f202545b495c7a0f80179cc",
-  "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.16/locator-1.6.16.romfs.z"
+  "z_sha256": "139f4a7786f0f828224c5af4fcdc7f84dfe4f04f7d8937c06b112a577f002576",
+  "z_url": "https://github.com/dakarpt/locator-firmware/releases/download/v1.6.17/locator-1.6.17.romfs.z"
 }
